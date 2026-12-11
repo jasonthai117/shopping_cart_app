@@ -1,0 +1,10 @@
+Name: Jason Thai
+Expected Grade: A
+Project: Option 1 - Shopping Cart ("Jason's Store")
+
+Summary of Implemented Features:
+- Fetches 100 live products via HTTP from DummyJSON (https://dummyjson.com/products?limit=100).
+- Uses Provider (ChangeNotifier) for reactive shopping cart state management.
+- Store catalog screen with responsive grid layout, live search bar, and category filter chips.
+- Individual product detail screens with Hero animations, ratings, stock info, and add/remove controls.
+- Shopping cart screen with quantity adjustment (+/-), live subtotals, total price calculation, clear cart, and checkout confirmation.
